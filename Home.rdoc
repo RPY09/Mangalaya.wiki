@@ -4,14 +4,9 @@
 Welcome to **Manga-Laya**, an interactive Manga Library Management System.
 
 ### 📄 Wiki Sections:
-- 📌 [Installation Guide](#installation-guide)
-- 👤 [User Guide](#user-guide)
-- 🔑 [Librarian Guide](#librarian-guide)
-- 📂 [Code Structure](#code-structure)
-- 🤝 [Contributing](#contributing)
-- ❓ [FAQ](#faq)
-
----
-
-## 🛠 Installation Guide
-[⬆ Back to Home](#home)
+- 📌 [Installation Guide](https://github.com/yourusername/Manga-Laya/wiki/Installation-Guide)
+- 👤 [User Guide](https://github.com/yourusername/Manga-Laya/wiki/User-Guide)
+- 🔑 [Librarian Guide](https://github.com/yourusername/Manga-Laya/wiki/Librarian-Guide)
+- 📂 [Code Structure](https://github.com/yourusername/Manga-Laya/wiki/Code-Structure)
+- 🤝 [Contributing](https://github.com/yourusername/Manga-Laya/wiki/Contributing)
+- ❓ [FAQ](https://github.com/yourusername/Manga-Laya/wiki/FAQ)
