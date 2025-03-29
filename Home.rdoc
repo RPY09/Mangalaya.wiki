@@ -4,7 +4,7 @@
 Welcome to **Manga-Laya**, an interactive Manga Library Management System.
 
 ### 📄 Wiki Sections:
-- 📌 [Installation Guide](https://github.com/yourusername/Manga-Laya/wiki/Installation-Guide)
+- 📌 Installation-Guide
 - 👤 [User Guide](https://github.com/yourusername/Manga-Laya/wiki/User-Guide)
 - 🔑 [Librarian Guide](https://github.com/yourusername/Manga-Laya/wiki/Librarian-Guide)
 - 📂 [Code Structure](https://github.com/yourusername/Manga-Laya/wiki/Code-Structure)
