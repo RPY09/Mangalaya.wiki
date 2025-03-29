@@ -1,125 +1,17 @@
 # 📖 Manga-Laya Wiki
 
-## 📌 Home
-**Manga-Laya** is an interactive Manga Library Management System that allows users to browse, add, and manage manga collections. Users can log in, add manga to their cart, and purchase books, while librarians can update the collection.
+## 📌 Home  
+Welcome to **Manga-Laya**, an interactive Manga Library Management System.
 
----
-
-## 🏠 Navigation
-### 📌 Sections:
-- [Home](#home)
-- [Installation Guide](#installation-guide)
-- [User Guide](#user-guide)
-- [Librarian Guide](#librarian-guide)
-- [Code Structure](#code-structure)
-- [Contributing](#contributing)
-- [FAQ](#faq)
+### 📄 Wiki Sections:
+- 📌 [Installation Guide](#installation-guide)
+- 👤 [User Guide](#user-guide)
+- 🔑 [Librarian Guide](#librarian-guide)
+- 📂 [Code Structure](#code-structure)
+- 🤝 [Contributing](#contributing)
+- ❓ [FAQ](#faq)
 
 ---
 
 ## 🛠 Installation Guide
-### 1️⃣ Clone the Repository
-```sh
-git clone https://github.com/yourusername/Manga-Laya.git
-```
-
-### 2️⃣ Open the Project
-- Navigate to the project folder.
-- Open `ELIBRARY.html` in a browser.
-
-### 3️⃣ Librarian Access
-- Click on **Librarian**.
-- Answer the secret question: `106`.
-- Redirected to the librarian panel.
-
-### 4️⃣ User Access
-- Click on **User** to browse manga.
-- Add books to cart and purchase them.
-
----
-
-## 👤 User Guide
-### 🔹 Features:
-- **View Manga**: Browse manga with title, author, year, price, and image.
-- **Search Manga**: Use the search bar to find specific manga.
-- **Add to Cart**: Click "Add to Cart" to store manga for purchase.
-- **Buy Manga**: Complete the purchase from the cart.
-- **Theme Toggle**: Switch between dark/light themes.
-
----
-
-## 🔑 Librarian Guide
-### 🔹 Features:
-- **Login using a Secret Code**
-- **Add Manga**: Provide title, author, year, price, and image URL.
-- **Remove Manga**: Delete manga from the collection.
-- **Local Storage Integration**: All data is stored in local storage.
-
----
-
-## 📂 Code Structure
-### 🔹 Main Files:
-```
-Manga-Laya/
-│-- ELIBRARY.html (Landing page)
-│-- user.html (User page to browse and buy manga)
-│-- libraryadd.html (Librarian page to add new manga)
-│-- hogwarts.html (Admin panel for managing books)
-│-- books.js (Manages book operations and storage)
-│-- user.js (Handles user interactions like search and cart management)
-│-- library.css (Main styling file)
-│-- README.md (Documentation file)
-```
-
-### 🔹 Main Classes:
-#### **Book Class**
-```js
-class Book {
-  constructor(title, author, year, price, image) {
-    this.title = title;
-    this.author = author;
-    this.year = year;
-    this.price = price;
-    this.image = image;
-  }
-}
-```
-#### **Library Class**
-```js
-class Library {
-  constructor() {
-    this.books = JSON.parse(localStorage.getItem("books")) || [];
-  }
-  saveToLocalStorage() {
-    localStorage.setItem("books", JSON.stringify(this.books));
-  }
-}
-```
-
----
-
-## 🤝 Contributing
-### 🔹 Steps to Contribute:
-1. Fork the repository.
-2. Create a new branch (`feature-name`).
-3. Make your changes and commit.
-4. Push to your fork.
-5. Create a pull request.
-
----
-
-## ❓ FAQ
-### 🔹 Why is my book not appearing after adding it?
-- Ensure the fields are filled correctly.
-- Check if local storage is enabled.
-
-### 🔹 How can I reset the library?
-- Clear the local storage by running:
-```js
-localStorage.removeItem("books");
-```
-
----
-
-🚀 **Happy Exploring Manga-Laya!**
-
+[⬆ Back to Home](#home)
