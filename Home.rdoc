@@ -5,6 +5,18 @@
 
 ---
 
+## 🏠 Navigation
+### 📌 Sections:
+- [Home](#home)
+- [Installation Guide](#installation-guide)
+- [User Guide](#user-guide)
+- [Librarian Guide](#librarian-guide)
+- [Code Structure](#code-structure)
+- [Contributing](#contributing)
+- [FAQ](#faq)
+
+---
+
 ## 🛠 Installation Guide
 ### 1️⃣ Clone the Repository
 ```sh
