@@ -1,12 +1,49 @@
-# 📖 Manga-Laya Wiki
+📖 Manga-Laya Wiki
 
-## 📌 Home  
-Welcome to **Manga-Laya**, an interactive Manga Library Management System.
+📌 Home
 
-### 📄 Wiki Sections:
-- 📌 Installation-Guide
-- 👤 [User Guide](https://github.com/yourusername/Manga-Laya/wiki/User-Guide)
-- 🔑 [Librarian Guide](https://github.com/yourusername/Manga-Laya/wiki/Librarian-Guide)
-- 📂 [Code Structure](https://github.com/yourusername/Manga-Laya/wiki/Code-Structure)
-- 🤝 [Contributing](https://github.com/yourusername/Manga-Laya/wiki/Contributing)
-- ❓ [FAQ](https://github.com/yourusername/Manga-Laya/wiki/FAQ)
+Manga-Laya is an interactive Manga Library Management System that allows users to browse, add, and manage manga collections. Users can log in, add manga to their cart, and purchase books, while librarians can update the collection.
+
+🏠 Navigation
+
+📌 Sections:
+
+Home
+
+Installation Guide
+
+User Guide
+
+Librarian Guide
+
+Code Structure
+
+Contributing
+
+FAQ
+
+🛠 Installation Guide
+
+1️⃣ Clone the Repository
+
+git clone https://github.com/yourusername/Manga-Laya.git
+
+2️⃣ Open the Project
+
+Navigate to the project folder.
+
+Open ELIBRARY.html in a browser.
+
+3️⃣ Librarian Access
+
+Click on Librarian.
+
+Answer the secret question: 106.
+
+Redirected to the librarian panel.
+
+4️⃣ User Access
+
+Click on User to browse manga.
+
+Add books to cart and purchase them.
