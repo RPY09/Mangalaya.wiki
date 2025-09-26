@@ -26,7 +26,7 @@ FAQ
 
 1️⃣ Clone the Repository
 
-git clone https://github.com/pranav-4337/Manga-Laya.git
+git clone https://github.com/rpy09/Manga-Laya.git
 
 2️⃣ Open the Project
 
